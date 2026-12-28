@@ -34,7 +34,7 @@ name: Daily YouTube Shorts Automation
       niche:
         description: 'Content niche'
         required: true
-        default: 'crime'
+        default: 'fitness'
         type: choice
         options:
           - fitness
@@ -47,7 +47,7 @@ name: Daily YouTube Shorts Automation
       language:
         description: 'Language of narration'
         required: true
-        default: 'hinglish'
+        default: 'hi'
         type: choice
         options:
           - hinglish
@@ -77,7 +77,7 @@ name: Daily YouTube Shorts Automation
       privacy:
         description: 'YouTube privacy status'
         required: true
-        default: 'public'
+        default: 'unlisted'
         type: choice
         options:
           - public
