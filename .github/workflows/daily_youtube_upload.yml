@@ -56,7 +56,7 @@ name: Daily YouTube Shorts Automation
       voice:
         description: 'AI Voiceover (Indian audience-friendly voices)'
         required: true
-        default: 'swara'
+        default: 'prabhat'
         type: choice
         options:
           - swara
